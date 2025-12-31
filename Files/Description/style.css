@@ -1,0 +1,185 @@
+/*  General properties for product description section page*/
+
+*{
+
+margin: 0;
+padding:0;
+font-family: sans-serif;
+box-sizing: border-box;
+}
+
+
+/*container attributes*/
+.contain{
+
+width: 100%;
+min-height:100vh;
+background:white;
+display:flex;
+align-items: center;
+justify-content: center;
+
+}
+
+/*product container block and image block*/
+
+.product{
+
+    width:90%;
+    max-width: 750px;
+    display:flex;
+
+}
+
+.gallery{
+
+width: 47%;
+background: #C0C0C0;
+box-shadow: -10px 5px 10px 10px black;
+transform: scale(1.08);
+
+}
+.gallery img{
+    width: 100%;
+    display: block;
+    
+    
+
+}
+
+/*attributes of detail class; for the details of the product*/
+
+.detail{
+width: 53%;
+background: #D0D0D0;
+padding: 40px;
+padding-left: 60px;
+font-size: 13px;
+box-shadow: -10px 5px 10px 10px black;
+font-weight: 500;
+color: #505050;
+
+}
+
+.detail h1{
+color: #383838;
+font-size: 40px;
+
+
+}
+
+.detail h2{
+    color: #404040;
+    font-size: 30px;
+    font-weight: 600;
+    
+    }
+
+.detail form{
+font-size: 15px;
+font-weight: 500;
+
+}
+
+/*a little option to elect the size of the product*/
+
+.size-select{
+
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+
+}
+
+.size-select p{ 
+
+    width:70px;
+}
+
+
+
+.size-select input:checked + span{ 
+
+   color:#383838;
+   font-weight: 600;
+}
+.size-select input{
+    display: none;
+}
+
+
+
+
+.size-select span{ 
+
+padding: 5px;
+margin-right: 10px;
+cursor: pointer;
+
+
+}
+
+.size-select span: hover{ 
+	background:#989898;
+}
+
+/* properties of button and quatity selector */
+
+.product a{
+	text-decoration: none;
+	color: white;
+}
+
+.quantity-select{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+.quantity-select p{
+
+    width: 75px;
+}
+.quantity-select .input{
+    margin-top: 10px;
+    align-items: center;
+    background:  #989898;
+    color: #404040;
+    border: 1px solid #383838;
+    outline: 0;
+    font-size:15px;
+    padding: 2px 2px 15px;
+    width: 50px;
+    border-radius: 12px;
+}
+
+form button{
+background: #404040;
+color:white ;
+font-size: 17px;
+width: 100%;
+padding: 10px;
+border-radius: 10px;
+border:0;
+outline: 0;
+margin-top: 50px;
+box-shadow: 0 10px 10px rgba(85, 63,240,0.25);
+cursor: pointer;
+
+}
+
+/* to make the font responsive */
+@media only screen and (max-width: 980px){
+	.detail h1{
+		font-size:30px;
+	}
+	.detail h2{
+		font-size:25px;
+	}
+}
+
+
+   
+
+   
+
+    

@@ -1,0 +1,462 @@
+
+/*-----------------------------------General body attributes--------------------------------------*/
+
+*{
+	padding: 0;
+	margin: 0;
+	
+}
+
+body{
+	background-color: #F0F0F0 !important;
+	font-family: sans-serif;
+}
+/*-----------------------------------header & navigation bar--------------------------------------*/
+
+
+/* basic attributes of the navigation bar in header */
+
+.top-nav-bar{
+	background-color: #383838;
+	height: 80px;
+	top:0;
+	position: sticky;
+	margin-bottom:20px;
+	border-bottom:3px solid black;
+	z-index:2;
+}
+
+
+/* classes defining the characteristics of the search box in the header */
+.form-control{
+	height:40px !important;
+	font-size: 20px !important;
+	margin-top:20px !important;
+	margin-left:30px !important;
+	border: 2px solid white !important;
+	border-radius: 20px 0px 0px 20px !important;
+	box-shadow: none !important;
+}
+.input-group-text{
+	height:40px !important;
+	background: white !important;
+	border: 2px solid white !important;
+	margin: 20px 10px 0px 0 !important;
+	border-radius: 0px 20px 20px 0px !important;
+	cursor: pointer;
+}
+.search-box{
+	display:inline-flex;
+	width:60%;
+}
+.bi-search{
+	color: #383838 !important;
+}
+
+/* this portion defines the properties of the navigation buttons in the header */
+
+.menu-bar{
+	width:40%;
+	margin-top:15px;
+	height:80px;
+	float:right;
+}
+.menu-bar ul{
+	display: inline-flex;
+	float:right;
+}
+.menu-bar ul li{
+	border-left: 2px solid #383838;
+	list-style-type: none;
+	padding: 10px 45px;
+	text-align: center;
+	background-color:white;
+	cursor:pointer;
+}
+.menu-bar ul li a{
+	font-size:20px;
+	font-weight:bold;
+	color: #383838;
+	text-decoration: none;
+}
+.bi-cart{
+	color: #383838 !important;
+	margin-right:5px;
+}
+.bi-house-fill{
+	color: #383838 !important;
+	margin-right:5px;
+}
+.bi-back{
+	color: #383838 !important;
+	margin-right:5px;
+}
+#logo{
+	height: 60px;
+	width: 320px;
+	margin-top:8px;
+	margin-left:10px;
+	filter : drop-shadow(3px 3px 2px black)
+	
+}
+
+/*  to make the  header responsive  */
+
+@media only screen and (max-width: 980px){
+	.top-nav-bar{
+		height: 150px;
+		border-bottom:0;
+	}
+	.search-box{
+		width:100%;
+	}
+	.menu-bar{
+		margin-top:0;
+		margin-right:15px;
+		width:100%;
+		height:50px;
+	}
+	.menu-bar ul{
+		width:100%;
+		margin:10px 0 0 0;
+	}
+	.menu-bar ul li{
+		padding: 7px 0px;
+		
+		width:100%;
+		height:50px;
+	}
+}
+
+
+/*-----------------------------------side menu--------------------------------------*/
+
+
+/* SIDE menu attributes*/
+.side-menu{
+	color:black;
+	height:600px;
+	width:15%;
+	font-size:15px;
+	float: left;
+	z-index:2;
+	background-color: #999999;
+}
+
+/*  for the list */
+.side-menu ul{
+	margin-left: 10px;
+	
+}
+.side-menu ul li{
+	list-style-type: none;
+	font-weight: bold;
+	margin-top: 10px;
+	cursor: pointer;
+}
+.side-menu ul li:hover{
+	color:white;
+}
+
+/* this portion is to hide the sub menu and only display when wanted , i.e mouse hovers over related part in the main menu*/
+
+.side-menu ul li ul{
+	display:none;
+	z-index:8;
+	top:190px;
+}
+.side-menu a{
+	text-decoration: none; /* Remove underline */
+	color: inherit; /* Use the color from the parent element */
+}
+.side-menu ul li:hover ul{
+	display: block;
+	height:200px;
+	margin-left:12.5%;
+	padding: 0 100px 10px 10px;
+	position: fixed;
+	background: #999999;
+	box-shadow: 1px 1px 4px 1px black;
+}
+.bi-caret-right-fill{
+	margin-top:5px;
+	margin-right:8px;
+	float:right;
+	
+}
+
+/* properties of the menu open and closing buttons */
+
+#menu-btn{
+	color: white;
+	margin:20px 2px 0 3px;
+	font-size:30px;
+	display:none;
+}
+#close-btn{
+	color: white;
+	margin:20px 2px 0 3px;
+	font-size:30px;
+	display:none;
+}
+
+/* making side menu responsive for small devices */
+
+@media only screen and (max-width: 980px){
+	#menu-btn{
+		display:block;
+	}
+	.side-menu{
+		display:none;
+		width:35%;
+		z-index:20;
+		top: 153px;
+		position:fixed;
+		font-size:12px;
+	}
+	.side-menu ul li ul{
+		top: 160px;
+	}
+	.side-menu ul li:hover ul{
+		margin-left:27%;
+	}
+}
+/*-----------------------------------slider--------------------------------------*/
+
+/*come properties to brought up the slider on specified location in web*/
+.slider{
+	width:85%;
+	margin-left:15%;
+	padding: 0 10px;
+}
+
+.carousel{
+	box-shadow: 1px 1px 5px 1px black;
+}
+.carousel-indicators{
+	z-index:1 !important;
+}
+.carousel-inner{
+	height: 600px !important;
+}
+@media only screen and (max-width: 980px){
+	
+	.slider{
+		width:100%;
+		margin-left:0%;
+	}
+	.carousel-inner{
+		height: 300px !important;
+	}
+}
+/*-- ---------------------------------info------------------------------------ -*/
+/*-- ---------------------------------properties about the thext displaying information about the company------------------------------------ -*/
+.info{
+	margin:50px 0;
+}
+.info p{
+	font-size: 18px;
+	text-align:justify;
+	
+}
+.about{
+	margin-top:5%;
+	margin-left:5%;
+	margin-right:5%;
+
+}
+.about p{
+	font-size:18px;
+}
+.about h1{
+	font-size:45px;
+}
+.about h3{
+	font-size:25px;
+}
+@media only screen and (max-width: 980px){
+	.info p{
+		font-size: 15px;	
+	}
+	.about p{
+		font-size:15px;
+	}	
+}
+
+/*-- ---------------------------------SALE Section------------------------------------ -*/
+/*-----------------------------------featured categories--------------------------------------*/
+
+.featured-cat{
+	margin: 50px 0;
+}
+
+.featured-cat img{
+	width:100%;
+	padding: 20px 0;
+	cursor: pointer;
+	transform: 2s;
+	height:300px;
+}
+
+.featured-cat img:hover{
+	transform: scale(1.1);
+}
+
+
+/* text box properties for section header */
+.title-box{
+	background:#383838;
+	color:white;
+	width:100%;
+	
+	padding: 4px 0px 8px;
+	padding-left:600px;
+	height: 50px;
+	margin-bottom: 30px;
+	display:flex;
+	border: 2px groove white;
+	box-shadow: 1px 1px 5px 1px black;
+}
+.title-box h2{
+	font-size:30px;
+}
+
+@media only screen and (max-width: 980px){
+	.title-box{
+		padding-left:130px;
+	}
+}
+.tile-box{
+	margin-left:10px;
+	background:#383838;
+	color:white;
+	width:90%;
+	
+	padding: 5px 0px 8px;
+	padding-left:600px;
+	height: 50px;
+	margin-bottom: 30px;
+	display:flex;
+	border: 2px groove rgb(255, 250, 210);
+	box-shadow: 1px 1px 5px 1px black;
+}
+.tile-box h2{
+	font-size:30px;
+}
+
+@media only screen and (max-width: 980px){
+	.tile-box{
+		padding-left:130px;
+	}
+}
+/*-----------------------------------prod-top--------------------------------------*/
+/* code to display the add to cart button on the card */
+.prod-top img{
+	width:100%;
+	height:100%;
+}
+
+.overlay-right{
+	display:block;
+	opacity:0;
+	position: absolute;
+	margin-left:5%;
+	width:70px;
+	
+}
+.overlay-right .bi{
+	cursor: pointer;
+	background-color:white;
+	color: #383838;
+	height:35px;
+	width:35px;
+	font-size:20px;
+	margin-bottom:5%;
+	z-index:1;
+}
+
+
+.overlay-right .btn-sec{
+	background:none !important;
+	border:none !important;
+	box-shadow:none !important;
+	
+}
+
+.prod-top:hover .overlay-right{
+	opacity:1 !important;
+	margin-left:5%;
+	transition:0.5s;
+}
+
+/*-----------------------------------prod-bottom--------------------------------------*/
+/* defining properties of product name , price and ratting */
+.prod-bottom .bi{
+	color:#383838;
+	font-size:20px;
+}
+.prod-bottom h3{
+	color:#383838;
+	font-size:20px;
+	font-weight:bold;
+}
+.prod-bottom h5{
+	color:#383838;
+	font-size:15px;
+	font-weight:bold;
+}
+
+
+/*-----------------------------------Cart--------------------------------------*/
+
+
+/* this portion is to define general properties of the cart web page */
+.products img{
+	margin-top:10px;
+	width:200px;
+	height:300px;
+}
+.products{
+	color:#383838;
+	background:#C0C0C0;
+}
+.bi-trash:hover{
+	cursor:pointer;
+	color:white;
+}
+
+/*-----------------------------------Footer--------------------------------------*/
+/*properties of the buttons*/
+.l_top{
+	margin-left:45%;
+	margin-top:3%;
+	background:#383838;
+	width:150px;
+	height:40px;
+}
+.l_top a{
+	color:white;
+	text-decoration: none; /* Remove underline */
+
+}
+.l_top:hover{
+		filter : drop-shadow(5px 5px 2px black)
+}
+/*properies of footer */
+.footer{
+	margin-top: 30px;
+	background: #383838;
+	color:rgb(255, 250, 210);
+}
+.footer h1{
+	font-size:25px;
+	margin:30px 0;
+}
+.footer p{
+	font-size:13px;
+}
+.footer a{
+	text-decoration: none; /* Remove underline */
+	color: inherit; /* Use the color from the parent element */
+}
+

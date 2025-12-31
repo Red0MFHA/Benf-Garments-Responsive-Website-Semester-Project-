@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	<title>Categories</title>
+	<link rel="stylesheet" href="mstylesheet.css">
+	<!-- inclusion of bootstrap files -->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.2/css/fontawesome.min.css">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" >
+	<link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+	<link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+	<script href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" "></script>
+	</head>
+
+	<body>
+<!-- ---------------------------------nav bar------------------------------------ -->
+		<div class="top-nav-bar">
+			<div class="search-box">
+				<span class="bi bi-list" id="menu-btn" onclick="openmenu()"></span>
+				<span class="bi bi-x-lg" id="close-btn" onclick="closemenu()" ></span>	<!-- These two are buttons which appaear on small screens to display side menu -->
+				<img id="logo" src="images/BenF01.png" alt="logo"/>	<!-- logo -->
+				
+				<input type="text" class="form-control">
+				<span class="input-group-text"><i class="bi bi-search"></i></span>	<!-- Search Box -->
+			</div>
+			
+			<div class="menu-bar">
+				<ul>
+					<li><a href="Homepage.html"><i class="bi bi-house-fill"></i>Home</a></li>
+					<li><a href="Categories.html"><i class="bi bi-back"></i>Categories</a></li>
+					<li><a href="Cart.html"><i class="bi bi-cart"></i>Cart</a></li>	<!-- These are the buttons to navigate-->
+				</ul>
+			</div>
+		</div>
+<!-- ---------------------------------side menu------------------------------------ -->
+		<section class="header" id="top">
+		<div class="side-menu" id="sm">
+			<ul>
+				<li><a href="Homepage.html#Feature">Featured</a></li>	<!-- components of side menu for navigation -->
+				
+				
+				<li><a href="Homepage.html#Sale">On Sale</a></li>
+				<li><a href="Categories.html#male">Gents</a><i class="bi bi-caret-right-fill"></i>
+				<ul>
+					<li><a href="Categories.html#classic">Classic</a></li>
+					<li><a href="Categories.html#homewear">Homewear</a></li>	<!-- components of side menu sub-section for navigation -->
+					<li><a href="Categories.html#tops">Tops</a></li>
+				</ul></li>
+				<li><a href="Categories.html#women">Female</a><i class="bi bi-caret-right-fill"></i>
+				<ul>
+					<li><a href="Categories.html#winter">Winter</a></li>
+					<li><a href="Categories.html#casual">Casual</a></li>
+					<li><a href="Categories.html#out">Tops</a></li>
+				</ul></li>
+				<li><a href="Categories.html#CHILD">Children</a></li>
+			</ul>
+		</div>
+
+
+<!-- ---------------------------------MENS_SECTION------------------------------------ -->
+							
+		<section class="featured-cat" id="male">
+		 <div class="container">
+			<div class="tile-box">
+		 		<h2>GENTS SECTION</h2>
+		 	</div>
+			<div class="row" id="classic">		
+				<div class="col-md-4">				<!-- inclusion of bootstrap classes for proper colomns -->
+				  <div class="prod-top">
+					<a href="Description/productmen1.html"><img src="Description/images/men1.jpg"></a>
+					  <div class="overlay-right">
+					    
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_men1.html"><i class="bi bi-cart-plus-fill"></i></a>			<!-- Add to cart button which appears when mouse hovers on product -->
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>			<!-- stars for rating -->
+				    <i class="bi bi-star-fill"></i>
+					<h3>SWEATSHIRT WITH RIBBED NECK</h3>
+					<h5>RS.7000</h5>			<!-- Product description -->
+				 </div>
+				</div>
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productmen5.html"><img src="Description/images/men5.jpg"></a>
+					  <div class="overlay-right">
+					    
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_men5.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-half"></i>
+				    
+					<h3>PLAIN SMOOTH SHIRT</h3>
+					<h5>RS.5500</h5>
+				 </div>
+				</div>
+
+
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productmen3.html"><img src="Description/images/men3.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_men3.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star"></i>
+				    <i class="bi bi-star"></i>
+					<h3>BASIC OVERSIZED TSHIRT</h3>
+					<h5>RS.4000</h5>
+				 </div>
+				</div>
+			</div>
+
+			<div class="row" id="homewear">
+
+
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productmen6.html"><img src="Description/images/men6.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_men6.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-half"></i>
+				    <i class="bi bi-star"></i>
+					<h3>GEOMETRIC JACQUARD JEANS</h3>
+					<h5>RS.7600</h5>
+				 </div>
+				</div>
+
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productmen4.html"><img src="Description/images/men4.jpg"></a>
+					  <div class="overlay-right">
+					    
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_men4.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star"></i>
+					<h3>TEXTURED OTTOMAN POLLO SHIRT</h3>
+					<h5>RS.4500</h5>
+				 </div>
+				</div>
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productmen7.html"><img src="Description/images/men7.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_men7.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-half"></i>
+					<h3>WAXED EFFECT JEANS - LIMITED EDITION</h3>
+					<h5>RS.6000</h5>
+				 </div>
+				</div>
+			<div class="row" id="tops">
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productmen2.html"><img src="Description/images/men2.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_men2.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star"></i>
+				    <i class="bi bi-star"></i>
+					<h3>TECHNICAL BOMBER JACKET</h3>
+					<h5>RS.6500</h5>
+				 </div>
+				</div>
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productmen8.html"><img src="Description/images/men8.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_men8.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-half"></i>
+					<h3>COMFORT BLAZER</h3>
+					<h5>RS.12000</h5>
+				 </div>
+				</div>
+
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productmen9.html"><img src="Description/images/men9.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_men9.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-half"></i>
+				    <i class="bi bi-star"></i>
+					<h3>TEXTURED CHECK OVERSHIRT</h3>
+					<h5>RS.9800</h5>
+				 </div>
+				</div>
+		 </div>
+		</section>
+<!-- ---------------------------------Children------------------------------------ -->
+		<section class="featured-cat" id="CHILD">
+		 <div class="container">
+			<div class="title-box">
+		 		<h2>CHILDREN</h2>
+		 	</div>
+			<div class="row">
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/kid5.html"><img src="Description/images/kid5.jpg"></a>
+					  <div class="overlay-right">
+					    
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_kid5.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star"></i>
+					<h3>CLASSICAL PINK SHIRT</h3>
+					<h5>RS.2500</h5>
+				 </div>
+				</div>
+
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/kid6.html"><img src="Description/images/kid6.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_kid6.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-half"></i>
+					<h3>BLUE GENETIC SHIRT</h3>
+					<h5>RS.3500</h5>
+				 </div>
+				</div>
+
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/kid4.html"><img src="Description/images/kid4.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_kid4.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-half"></i>
+				    <i class="bi bi-star"></i>
+					<h3>TEXTURED PANTS</h3>
+					<h5>RS.3000</h5>
+				 
+				</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/kid7.html"><img src="Description/images/kid7.jpg"></a>
+					  <div class="overlay-right">
+					    
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_kid7.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+					<h3>LEATHER EFFECT EMBROIDERED DRESS</h3>
+					<h5>RS.5000</h5>
+				 </div>
+				</div>
+
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/kid8.html"><img src="Description/images/kid8.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_kid8.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star"></i>
+					<h3>CORDUROY CULOTTES</h3>
+					<h5>RS.2500</h5>
+				 </div>
+				</div>
+
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/kid9.html"><img src="Description/images/kid9.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_kid9.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-half"></i>
+				    <i class="bi bi-star"></i>
+					<h3>PLUSH HOODIE AND TROUSERS CO ORD</h3>
+					<h5>RS.3000</h5>
+				 
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/kid1.html"><img src="Description/images/kid1.jpg"></a>
+					  <div class="overlay-right">
+					    
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_kid1.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star"></i>
+					<h3>FAUX FUR THREE QUARTER LENGTH COAT</h3>
+					<h5>RS.3000</h5>
+				 </div>
+				</div>
+
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/kid2.html"><img src="Description/images/kid2.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_kid2.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+					<h3>TEXTURED WRAP KNIT SWEATER</h3>
+					<h5>RS.4500</h5>
+				 </div>
+				</div>
+
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/kid3.html"><img src="Description/images/kid3.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_kid3.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star"></i>
+					<h3>TEXTURED COLLAR SHIRT</h3>
+					<h5>RS.3500</h5>
+				 
+				</div>
+			</div>
+		 </div>
+		</section>
+<!-- ---------------------------------WOMEN_SECTION------------------------------------ -->
+
+		<section class="featured-cat" id="women">
+		 <div class="container">
+			<div class="tile-box">
+		 		<h2>WOMEN SECTION</h2>
+		 	</div>
+			<div class="row" id="winter">
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productwomen1.html"><img src="Description/images/women1.jpg"></a>
+					  <div class="overlay-right">
+					    
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_women1.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+					<h3>DIAMOND POINTELLE KNIT SWEATER</h3>
+					<h5>RS.6500</h5>
+				 </div>
+				</div>
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productwomen2.html"><img src="Description/images/women2.jpg"></a>
+					  <div class="overlay-right">
+					    
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_women2.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-half"></i>
+				    
+					<h3>RIBBED KNIT SWEATER WITH CENTRAL SEAM</h3>
+					<h5>RS.9000</h5>
+				 </div>
+				</div>
+
+
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productwomen9.html"><img src="Description/images/women9.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_women9.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star"></i>
+					<h3>KNIT SWEATER WITH BELT</h3>
+					<h5>RS.9000</h5>
+				 </div>
+				</div>
+			</div>
+
+			<div class="row" id="casual">
+
+
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productwomen3.html"><img src="Description/images/women3.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_women3.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-half"></i>
+				    <i class="bi bi-star"></i>
+					<h3>SHIRT DRESS WITH BELT</h3>
+					<h5>RS.9000</h5>
+				 </div>
+				</div>
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productwomen5.html"><img src="Description/images/women5.jpg"></a>
+					  <div class="overlay-right">
+					    
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_women5.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star"></i>
+					<h3>KNIT MIDI MALT DRESS</h3>
+					<h5>RS.7000</h5>
+				 </div>
+				</div>
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productwomen4.html"><img src="Description/images/women4.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_women4.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-half"></i>
+					<h3>KNIT MIDI DRESS WITH SASH BELT</h3>
+					<h5>RS.9000</h5>
+				 </div>
+				</div>
+			<div class="row" id="out">
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productwomen6.html"><img src="Description/images/women6.png"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_women6.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star"></i>
+				    <i class="bi bi-star"></i>
+					<h3>CLASSIC LONG COAT</h3>
+					<h5>RS.13000</h5>
+				 </div>
+				</div>
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productwomen7.html"><img src="Description/images/women7.png"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_women7.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-half"></i>
+					<h3>WATER-PROOF BLACK JACKET</h3>
+					<h5>RS.8500</h5>
+				 </div>
+				</div>
+
+
+				<div class="col-md-4">
+				  <div class="prod-top">
+					<a href="Description/productwomen8.html"><img src="Description/images/women8.jpg"></a>
+					  <div class="overlay-right">
+					   
+					    <button type="button" class="btn btn-sec" title="Add to cart">
+					    <a href="Description/Cart_women8.html"><i class="bi bi-cart-plus-fill"></i></a>
+					    </button>
+					  </div>
+				  </div>
+				 <div class="prod-bottom text-center">
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-fill"></i>
+				    <i class="bi bi-star-half"></i>
+				    <i class="bi bi-star"></i>
+					<h3>FLOWING WRAP TROUSERS</h3>
+					<h5>RS.7450</h5>
+				 </div>
+				</div>
+		 </div>
+		</section>
+		
+		<button class="l_top"><a href="#top">Back to top</a></button>
+<!-- ---------------------------------Footer------------------------------------ -->
+		
+		 <section class="footer">
+			<div class="container text-center">
+				<div class="row">
+				 <div class="col-md-4">				<!-- Contact Information -->
+				 	<h1>Contact Info</h1>
+				 	<p><i class="bi bi-telephone"></i> +92 1111 0000222</p>
+					<p><i class="bi bi-telephone"></i> +92 2222 0000111</p>
+					<p><i class="bi bi-signpost"></i> Office# B502, Main Plaza, Mumtaz City, Islamabad <p>
+					<p><i class="bi bi-envelope"></i> BENFp502gar@gmail.com</p>
+				</div>
+
+				 <div class="col-md-4">
+
+				 	<h1>About BENF Policies</h1>			<!-- Policies Information -->
+				 	<p><a href="About.html#pvc">Privacy Policy</a></p>
+					<p><a href="About.html#tou">Terms of Use</a></p>
+					<p><a href="About.html#rp">Return Policy</a></p>
+					<p><a href="About.html#dp">Discount Offers</a></p>
+				</div>
+				 <div class="col-md-4">
+
+				 	<h1>Follow Us</h1>			<!-- Digital Platforms Information -->
+				 	<p><i class="bi bi-youtube"></i> BENF GARMENTS</p>
+					<p><i class="bi bi-twitter"></i> BenFgarmentsICT</p>
+					<p><i class="bi bi-facebook"></i> BENF GARMENTS</p>
+					<p><i class="bi bi-threads"></i> BenFgarmentsICT</p>
+				</div>
+				</div>
+			</div>
+		 </section>
+		
+		
+		
+		
+		
+	<!--including bootstrap -->
+		<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" "></script>
+		<script href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+		<!-- for opening and closing of side menu-->
+		<script>
+			function openmenu(){
+				document.getElementById("sm").style.display="block";
+				document.getElementById("menu-btn").style.display="none";
+				document.getElementById("close-btn").style.display="block";
+			}
+			function closemenu(){
+				document.getElementById("sm").style.display="none";
+				document.getElementById("menu-btn").style.display="block";
+				document.getElementById("close-btn").style.display="none";
+			}
+		</script>
+	</body>
+
+</html>
